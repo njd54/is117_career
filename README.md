@@ -1,4 +1,3 @@
-
 # IS117 Career Portfolio — Nicholas Duarte
 
 **Student:** Nicholas Duarte  
@@ -28,7 +27,7 @@ career interests through a responsive and accessible portfolio.
 | Résumé Draft | [View Résumé](https://njd54.github.io/is117_career/resume.html) |
 | Career Research | [View Research](https://njd54.github.io/is117_career/research.html) |
 
-Publication and link verification are pending.
+Both layouts were reported published on GitHub Pages. The latest résumé-button deployment has not been independently verified.
 
 ## Build A/B Project Record
 
@@ -79,13 +78,16 @@ examining detailed project case studies.
 | Responsive design | Stacked cards | Stacked navigation and content |
 
 Both layouts contain equivalent project information
-and will be evaluated using the same usability tasks.
+and were evaluated using the same usability tasks.
 
-My preliminary preference is Layout A because it
-emphasizes practical technical experience.
+### Final Layout Selection
 
-The final layout selection will be based on usability
-testing and actual peer feedback.
+I selected **Layout A — Project-first** because it makes project
+experience and individual contributions easier to discover.
+My peer reviewer also preferred Layout A, while noting that
+Layout B makes the résumé and technical skills easier to locate.
+The feedback-based revision promotes the résumé button in the
+Layout A hero without changing the project case studies.
 
 ## Featured Projects
 
@@ -275,33 +277,40 @@ Open the following pages in a web browser:
 
 ## Portfolio Testing and Verification
 
-Both layouts will be evaluated using the same tasks
-to provide a consistent comparison.
+Both layouts were evaluated using the same functionality tasks.
+The initial local checks were reported as nine out of nine passed.
 
 | Usability Task | Layout A | Layout B |
 | --- | --- | --- |
-| Locate the résumé | Pending | Pending |
-| Find the UNBOUND case study | Pending | Pending |
-| Find the CampusFuel case study | Pending | Pending |
-| Identify individual contributions | Pending | Pending |
-| Locate project repository links | Pending | Pending |
-| Locate GitHub and LinkedIn profiles | Pending | Pending |
-| Switch between portfolio layouts | Pending | Pending |
+| Load page and shared stylesheet | Pass | Pass |
+| Locate and open the résumé | Pass | Pass |
+| Find the UNBOUND case study | Pass | Pass |
+| Find the CampusFuel case study | Pass | Pass |
+| Identify individual contributions | Pass | Pass |
+| Open project repository links | Pass | Pass |
+| Open GitHub and LinkedIn profiles | Pass | Pass |
+| Switch between portfolio layouts | Pass | Pass |
+| Open career research | Pass | Pass |
 
-Additional checks include:
+Mobile, keyboard navigation, and Lighthouse checks were marked
+complete in the project checklist. Exact Lighthouse scores and
+individual accessibility findings were not recorded here.
 
-- Desktop and mobile responsiveness.
-- Keyboard navigation.
-- Visible keyboard focus.
-- Skip-to-content functionality.
-- Color contrast.
-- Heading structure.
-- Internal and external links.
-- Lighthouse accessibility testing.
+### Peer Feedback and Revision
 
-Actual testing results, peer feedback, revisions,
-and final layout selection will be documented in
-[docs/build-ab.md](docs/build-ab.md).
+- [Peer Review Issue #4](https://github.com/njd54/is117_career/issues/4)
+- Reviewer: PazuAvalon.
+- Feedback: Both layouts made the required information discoverable.
+  Layout A was preferred for its project cards; Layout B made
+  qualifications easier to locate.
+- Decision: Fix the résumé button prominence in Layout A.
+- Revision: Move the résumé button first in the hero and apply the
+  primary button style, retaining the project navigation.
+- Issue status: Closed, as reported by the author.
+- Retest: A separate reviewer confirmation has not been documented.
+
+See [docs/build-ab.md](docs/build-ab.md) for the full comparison,
+verification record, and final layout decision.
 
 ---
 
@@ -570,23 +579,21 @@ have been preserved.
 ### December 2026 — Portfolio Build
 
 - [x] Career research documentation.
-- [x] Layout A draft.
-- [x] Layout B draft.
-- [x] Shared responsive stylesheet draft.
-- [x] UNBOUND project case study.
-- [x] CampusFuel group project case study.
-- [x] IT490 Event Planner case study.
+- [x] Layout A and Layout B.
+- [x] Shared responsive stylesheet.
+- [x] UNBOUND, CampusFuel, and IT490 case studies.
 - [x] Professional résumé draft.
 - [x] GitHub and LinkedIn links.
-- [x] Build A/B documentation draft.
-- [ ] Local functionality testing.
-- [ ] Desktop and mobile verification.
-- [ ] Accessibility testing.
-- [ ] External link verification.
-- [ ] GitHub Pages publication verification.
-- [ ] Peer feedback.
-- [ ] Feedback-based revisions and retesting.
-- [ ] Final layout selection.
+- [x] Build A/B documentation prepared.
+- [x] Local functionality testing (9/9 reported passed).
+- [x] Desktop and mobile verification (reported).
+- [x] Accessibility testing (reported; exact scores not recorded).
+- [x] External link verification (initial local checks).
+- [x] GitHub Pages publication (reported).
+- [x] Peer feedback and issue closure.
+- [x] Feedback-based revision prepared.
+- [x] Final layout selection: Layout A.
+- [ ] Confirm latest revision deployment and document peer retest.
 - [ ] Canvas submission.
 
 The full personal career reflection and private

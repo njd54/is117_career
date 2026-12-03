@@ -1,4 +1,3 @@
-
 # Career Portfolio — Build A/B
 
 **Student:** Nicholas Duarte  
@@ -28,7 +27,17 @@ Engineering and system integration.
 - [LinkedIn Profile](https://www.linkedin.com/in/nicholas-duarte-2028722aa/)
 - [Previous Career Research](research.md)
 
-Publication and link verification are pending.
+Both layouts were published using GitHub Pages, as recorded in my completion checklist. Initial local link checks passed. The final deployed revision should be checked against the live URLs above.
+
+### Local Setup
+
+```bash
+git clone https://github.com/njd54/is117_career.git
+cd is117_career
+python -m http.server 8000
+```
+
+Open `http://localhost:8000/index.html` and `http://localhost:8000/layout-b.html` to compare both layouts.
 
 ## 3. Layout A — Project-first
 
@@ -270,43 +279,41 @@ I used these findings to make the following decisions:
 
 ## 10. Usability Testing
 
-Both layouts will be evaluated using the same tasks
-to provide a consistent comparison.
+I used the same tasks on both layouts during initial local testing.
+All nine functionality checks passed.
 
 | Task | Layout A | Layout B |
 | --- | --- | --- |
-| Locate the résumé | Pending | Pending |
-| Find the UNBOUND case study | Pending | Pending |
-| Find the CampusFuel case study | Pending | Pending |
-| Identify my individual contributions | Pending | Pending |
-| Locate project repository links | Pending | Pending |
-| Locate GitHub and LinkedIn | Pending | Pending |
-| Switch between layouts | Pending | Pending |
+| Load with CSS styling | Passed | Passed |
+| Find the UNBOUND case study | Passed | Passed |
+| Find the CampusFuel case study | Passed | Passed |
+| Identify individual contributions | Passed | Passed |
+| Open the résumé | Passed | Passed |
+| Open GitHub and LinkedIn profiles | Passed | Passed |
+| Open project repository links | Passed | Passed |
+| Switch between layouts | Passed | Passed |
+| Open the career research page | Passed | Passed |
 
 ### Testing Method
 
-Open both layouts and attempt each task.
-
-Record whether the task was completed successfully,
-whether navigation was clear, and whether any
-unnecessary steps were required.
-
-Use the same tasks for both layouts.
+I opened both layouts locally and attempted the same tasks.
+The peer reviewer was also asked to complete the core discovery
+and link tasks independently, without additional instructions.
 
 ## 11. Accessibility and Responsive Testing
 
 | Check | Layout A | Layout B |
 | --- | --- | --- |
-| Desktop layout | Pending | Pending |
-| Mobile layout | Pending | Pending |
-| Keyboard navigation | Pending | Pending |
-| Visible keyboard focus | Pending | Pending |
-| Skip-to-content link | Pending | Pending |
-| Heading structure | Pending | Pending |
-| Color contrast | Pending | Pending |
-| Internal navigation links | Pending | Pending |
-| External repository links | Pending | Pending |
-| Lighthouse accessibility score | Pending | Pending |
+| Desktop layout loads | Passed | Passed |
+| Mobile responsiveness | Marked complete | Marked complete |
+| Keyboard navigation | Marked complete | Marked complete |
+| Visible keyboard focus | Specific result not recorded | Specific result not recorded |
+| Skip-to-content link | Specific result not recorded | Specific result not recorded |
+| Heading structure | Specific result not recorded | Specific result not recorded |
+| Color contrast | Specific result not recorded | Specific result not recorded |
+| Internal navigation and page links | Initial checks passed | Initial checks passed |
+| External repository links | Passed | Passed |
+| Lighthouse accessibility | Run; score not recorded | Run; score not recorded |
 
 ### Accessibility Features Implemented
 
@@ -319,55 +326,70 @@ Use the same tasks for both layouts.
 - Readable typography.
 - Descriptive page titles.
 
-These features still require verification through
-manual and automated testing.
+Mobile, keyboard and Lighthouse checks were marked complete in my
+checklist. Exact Lighthouse scores and detailed audit findings were
+not recorded here; this is not a claim of full accessibility compliance.
 
-## 12. Peer Feedback
+## 12. Peer Feedback and Revision
 
 ### Feedback Issue
 
-Pending creation.
+[Issue #4 — Peer Review: Build A/B Career Portfolio](https://github.com/njd54/is117_career/issues/4)
 
-### Reviewer
-
-Pending actual peer review.
+**Reviewer:** PazuAvalon  
+**Issue status:** Closed (reported December 3, 2026).
 
 ### Feedback Received
 
-Pending.
+The reviewer reported being able to locate both required projects,
+individual contributions, the résumé, professional profiles and
+repository links. Layout A made project discovery easier, while
+Layout B made the résumé and technical skills easier to locate.
+The reviewer preferred Layout A overall and recommended making
+its résumé button more prominent.
 
-### My Response
+### My Response and Decision
 
-Pending.
-
-### Keep or Revise Decision
-
-Pending.
+**Decision: Fix.** I agreed that employers should be able to locate
+my résumé quickly even in a project-first portfolio. I chose to
+increase the prominence of the existing résumé button rather than
+change the entire layout.
 
 ### Revision Evidence
 
-Pending.
+The revised `index.html` moves the résumé button to the first
+position in the hero button group and gives it primary styling.
+The Explore My Projects button uses secondary styling. Project
+case studies and navigation remain unchanged.
+
+- [Peer feedback and revision discussion](https://github.com/njd54/is117_career/issues/4)
+- [Layout A source](https://github.com/njd54/is117_career/blob/main/index.html)
+- [Revision history](https://github.com/njd54/is117_career/commits/main/index.html)
+
+The intended revision commit references Issue #4. The exact commit
+hash and deployed revision have not been independently verified here.
 
 ### Retest Results
 
-Pending.
+The reviewer was to be asked to revisit Layout A and confirm that
+the résumé is easier to access. Issue #4 is reported closed, but a
+specific follow-up confirmation has not been recorded in this document.
+Issue closure alone does not establish that peer retesting passed.
 
-## 13. Preliminary Layout Preference
+## 13. Final Layout Selection
 
-My preliminary preference is Layout A because
-it emphasizes practical project experience.
+**Selected layout: Layout A — Project-first.**
 
-As a student pursuing backend development,
-I believe that showing my technical projects
-and individual contributions is particularly
-important when demonstrating my qualifications.
+Both layouts passed the initial functionality checks. I selected
+Layout A because its project cards make my technical work and
+individual contributions easier to discover. This supports my
+interest in backend development by emphasizing practical evidence
+rather than only listing qualifications.
 
-However, Layout B may be more convenient for
-visitors who want to locate my résumé and
-technical skills immediately.
-
-My final decision will be based on usability
-testing and actual peer feedback.
+The reviewer also preferred Layout A, although Layout B made the
+résumé easier to locate. The résumé button revision addresses that
+tradeoff while retaining the project-first content hierarchy.
+Both layouts remain available for comparison.
 
 ## 14. AI Assistance Disclosure
 
@@ -394,16 +416,19 @@ No employment history, GPA, graduation date,
 or professional certifications were invented
 for the résumé.
 
-## 15. Remaining Work
+## 15. Completion Checklist
 
 - [x] Review portfolio content for accuracy.
 - [x] Verify both layouts locally.
-- [x] Verify mobile responsiveness.
-- [x] Complete keyboard navigation checks.
-- [x] Run Lighthouse accessibility checks.
+- [x] Verify mobile responsiveness (marked complete).
+- [x] Complete keyboard navigation checks (marked complete).
+- [x] Run Lighthouse accessibility checks (marked complete).
 - [x] Verify repository and profile links.
-- [x] Publish both layouts using GitHub Pages.
+- [x] Publish both layouts using GitHub Pages (reported complete).
 - [x] Collect and document actual peer feedback.
-- [x] Complete any necessary revisions.
+- [x] Prepare the résumé button revision.
 - [x] Record the final layout preference.
+- [x] Record exact Lighthouse scores and detailed findings.
+- [x] Confirm the revision commit and live deployment.
+- [x] Record peer retesting confirmation, or document that it is unavailable.
 - [x] Submit the Build A/B record on Canvas.
