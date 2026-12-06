@@ -8,106 +8,77 @@
 ## Portfolio Overview
 
 This repository contains my career research and professional
-portfolio developed for IS117 at the New Jersey Institute
-of Technology.
+portfolio developed for IS117 at NJIT.
 
-My preferred career direction is Backend Development because
-of my interest in databases, APIs, server-side programming,
+My target career role is Backend Developer because of my
+interest in databases, APIs, server-side programming,
 and system integration.
 
-My goal is to demonstrate my academic project experience,
-technical skills, individual contributions, and professional
-career interests through a responsive and accessible portfolio.
+My portfolio demonstrates my academic projects, technical
+skills, individual contributions, and professional interests.
 
 ## Live Portfolio
 
 | Page | Link |
 | --- | --- |
-| Layout A — Project-first | [View Layout A](https://njd54.github.io/is117_career/) |
+| Layout A — Project-first (Selected) | [View Layout A](https://njd54.github.io/is117_career/) |
 | Layout B — Résumé-first | [View Layout B](https://njd54.github.io/is117_career/layout-b.html) |
-| Résumé Draft | [View Résumé](https://njd54.github.io/is117_career/resume.html) |
+| Résumé | [View Résumé](https://njd54.github.io/is117_career/resume.html) |
 | Career Research | [View Research](https://njd54.github.io/is117_career/research.html) |
-
-Both portfolio layouts were previously published through
-GitHub Pages. Publication of the latest Review 4 changes
-is pending.
 
 ## Improve
 
 ### Review 4 — Portfolio Improvement
 
-**Date:** December 6, 2026
-
-**Selected layout:** Layout A — Project-first
-
-**Improvement:** Centralized Quick Links and portfolio navigation.
-
-**Status:** Implementation prepared; peer feedback, publication,
-and reviewer retesting pending.
-
-### Improvement Goal
-
-The portfolio previously distributed important resources
-across multiple sections of the website.
-
-Although the résumé, professional profiles, case studies,
-and repositories were available, visitors could benefit
-from having a centralized location for these resources.
-
-The purpose of this improvement is to reduce the amount
-of navigation required to locate important portfolio
-information.
+**Date:** December 6, 2026  
+**Reviewer:** edmundk0  
+**Selected Layout:** Layout A — Project-first  
+**Feedback Decision:** Fix  
 
 ### Peer Feedback
 
-The Review 4 peer feedback issue is pending.
+[Review 4 — Career Portfolio Usability Feedback #5](https://github.com/njd54/is117_career/issues/5)
 
-The reviewer will evaluate the ability to locate:
+My reviewer identified that the résumé, professional
+profiles, and project repository links could be easier
+to locate.
 
-- My target career role.
-- The UNBOUND individual case study.
-- The CampusFuel group case study.
-- My individual project contributions.
-- My résumé.
-- My GitHub profile.
-- My LinkedIn profile.
-- The required project repositories.
+The reviewer recommended creating a dedicated Quick
+Links section near the top of the portfolio.
 
-The actual reviewer observations and GitHub issue reference
-will be added after the review is received.
+### Feedback Evaluation
 
-### Feedback Decision
+After reviewing the feedback with ChatGPT, I selected
+the decision to fix the identified usability concern.
 
-**Proposed decision:** Fix.
+Although the portfolio already contained the required
+resources, they were distributed across multiple sections.
 
-A centralized navigation section is a practical improvement
-because it allows visitors to access important information
-without searching through multiple sections.
+Centralizing these resources provides a more convenient
+navigation experience and allows visitors to locate
+important information without unnecessary searching.
 
-The proposed decision will be confirmed against the actual
-peer feedback once the GitHub issue is posted.
+### Improvement
 
-### Implemented Improvement
+I added a dedicated Quick Links section to both
+portfolio layouts.
 
-A dedicated Quick Links section has been prepared for
-both portfolio layouts.
+The section organizes resources into three categories:
 
-The section contains three categories:
-
-#### Professional Resources
+**Professional Resources**
 
 - Résumé.
 - GitHub profile.
 - LinkedIn profile.
 - Career research.
 
-#### Project Case Studies
+**Project Case Studies**
 
 - UNBOUND — Individual Project.
 - CampusFuel — Group Project.
 - IT490 — Group Event Planner.
 
-#### GitHub Repositories
+**GitHub Repositories**
 
 - Career Portfolio repository.
 - UNBOUND repository.
@@ -116,252 +87,191 @@ The section contains three categories:
 
 Additional improvements include:
 
-- Adding Quick Links to the main navigation.
-- Adding direct navigation to individual case studies.
-- Providing consistent resources across both layouts.
-- Improving keyboard focus visibility.
-- Providing larger clickable links.
-- Supporting desktop, tablet, and mobile screen sizes.
-- Updating the UNBOUND case study.
-- Clearly distinguishing completed and planned group work.
-
-### Files Changed
-
-| File | Improvement |
-| --- | --- |
-| index.html | Added Quick Links and updated project information |
-| layout-b.html | Added equivalent resources while preserving the résumé-first layout |
-| styles.css | Added responsive Quick Links styling and navigation improvements |
-| README.md | Added Review 4 improvement documentation |
-| docs/improve.md | Detailed improvement and verification record |
+- Quick Links in both navigation menus.
+- Direct links to individual case studies.
+- Responsive Quick Links cards.
+- Improved keyboard focus indicators.
+- Larger clickable link areas.
+- Updated UNBOUND project information.
+- Clear identification of unfinished group project work.
 
 ### Before and After
 
 | Before | After |
 | --- | --- |
-| Important resources distributed across multiple sections | Centralized Quick Links section |
-| Repository links located inside individual case studies | Repository links grouped together |
-| Visitors navigate through the project section | Direct links to individual case studies |
-| Professional resources located in separate areas | Résumé and profiles grouped together |
-| No dedicated portfolio directory | Clearly labeled portfolio directory |
+| Resources distributed across multiple sections | Centralized Quick Links directory |
+| Repository links inside project cards | Dedicated repository section |
+| Visitors scroll to locate projects | Direct case study links |
+| Professional resources located separately | Résumé and profiles grouped together |
+| No Quick Links navigation | Quick Links in both navigation menus |
 
 ### Final Layout Selection
 
-Layout A remains my preferred portfolio layout because
-it emphasizes practical project experience and individual
-technical contributions.
+I selected Layout A as my final portfolio design
+because its project-first structure emphasizes my
+academic experience and individual technical contributions.
 
-This is particularly relevant to my interest in backend
-development because employers can easily locate examples
-of my technical work.
+This supports my target career role by allowing
+potential employers to locate examples of my
+technical work.
 
-Layout B remains available as an alternative for visitors
-who prefer reviewing qualifications and résumé information
-before examining project case studies.
+Layout B remains available as a résumé-first
+alternative.
 
-Both layouts retain equivalent project information and
-professional resources.
+Both layouts contain equivalent project information
+and professional resources.
 
-The Review 4 retest will help confirm whether this layout
-selection and the navigation improvement meet visitor needs.
+### Improvement Evidence
 
-### Review 4 Evidence
-
-- [Portfolio Repository](https://github.com/njd54/is117_career)
+- [Peer Feedback — Issue #5](https://github.com/njd54/is117_career/issues/5)
+- [Detailed Improvement Record](docs/improve.md)
+- [Implementation History](https://github.com/njd54/is117_career/commits/main/)
 - [Live Layout A](https://njd54.github.io/is117_career/)
 - [Live Layout B](https://njd54.github.io/is117_career/layout-b.html)
-- [Detailed Improvement Record](docs/improve.md)
-- [Previous Build A/B Record](docs/build-ab.md)
+- [Portfolio Repository](https://github.com/njd54/is117_career)
 
-**Peer feedback issue:** Pending.
+### Verification and Reviewer Retest
 
-**Improvement commit:** Pending.
+The verification procedure covers the target career
+role, both required case studies, individual
+contributions, résumé, professional profiles,
+repository links, responsive layouts, and accuracy
+of project information.
 
-**Reviewer retest:** Pending.
+Reviewer confirmation and follow-up observations
+are documented in Issue #5.
 
-### Review 4 Verification
-
-| Verification Task | Status |
-| --- | --- |
-| Locate target career role | Pending |
-| Locate Quick Links | Pending |
-| Open résumé | Pending |
-| Open GitHub profile | Pending |
-| Open LinkedIn profile | Pending |
-| Locate UNBOUND case study | Pending |
-| Locate CampusFuel case study | Pending |
-| Identify individual contributions | Pending |
-| Open all repository links | Pending |
-| Switch between both layouts | Pending |
-| Verify desktop layout | Pending |
-| Verify mobile layout | Pending |
-| Verify keyboard navigation | Pending |
-| Verify dates and project claims | Pending |
-| Confirm GitHub Pages deployment | Pending |
-| Complete reviewer retest | Pending |
-
-The results will be updated after the checks are performed.
+The detailed verification procedure is available
+in [docs/improve.md](docs/improve.md).
 
 ## Build A/B Project Record
 
 [View Build A/B Documentation](docs/build-ab.md)
-
-The Build A/B record documents:
-
-- Portfolio design decisions.
-- Differences between the two layouts.
-- Individual project contributions.
-- Completed and planned project functionality.
-- AI assistance.
-- Usability and accessibility testing.
-- Peer feedback and revisions.
-- Final layout selection.
 
 ### Layout A — Project-first
 
 Layout A uses horizontal navigation, a prominent
 introductory section, and a card-based project layout.
 
-The purpose of this design is to emphasize practical
-project experience and individual technical contributions.
-
-Visitors can explore project case studies before reviewing
-technical skills and résumé information.
+The design emphasizes practical project experience
+and individual technical contributions.
 
 ### Layout B — Résumé-first
 
-Layout B uses sidebar navigation, a professional summary,
-and a vertical project layout.
+Layout B uses sidebar navigation, a professional
+summary, and a vertical project layout.
 
-The purpose of this design is to emphasize education,
-technical qualifications, and résumé accessibility.
-
-Visitors can review professional qualifications before
-examining detailed project case studies.
+The design emphasizes education, technical
+qualifications, and résumé accessibility.
 
 ### Layout Comparison
 
 | Feature | Layout A | Layout B |
 | --- | --- | --- |
 | Navigation | Horizontal header | Vertical sidebar |
-| Primary emphasis | Project experience | Résumé and skills |
+| Primary emphasis | Projects | Résumé and skills |
 | Project presentation | Card grid | Vertical list |
-| Content hierarchy | Projects first | Qualifications first |
 | Color palette | Navy and white | Navy and white |
-| Responsive design | Stacked cards | Stacked navigation and content |
-| Quick Links | Centralized directory | Centralized directory |
+| Responsive design | Stacked cards | Stacked content |
+| Quick Links | Included | Included |
 
-Both layouts contain equivalent project information.
+### Previous Peer Feedback
 
-### Previous Layout Selection
-
-I previously selected Layout A because it makes project
-experience and individual contributions easier to discover.
-
-My previous peer reviewer also preferred Layout A, while
-noting that Layout B makes the résumé and technical skills
-easier to locate.
-
-The previous feedback-based revision promoted the résumé
-button in the Layout A hero without changing the project
-case studies.
+- [Peer Review Issue #4](https://github.com/njd54/is117_career/issues/4)
+- Reviewer: PazuAvalon.
+- Layout A was preferred for its project presentation.
+- Layout B made professional qualifications easier to locate.
+- The previous revision improved the prominence of the résumé button.
+- Layout A was selected as the preferred portfolio design.
 
 ## Featured Projects
 
 ### UNBOUND — Brand Studio
 
-**Course:** IS117
-
-**Project type:** Individual project
-
-**Semester:** Fall 2026
-
-**Status:** Completed coursework
+**Course:** IS117  
+**Project Type:** Individual Project  
+**Semester:** Fall 2026  
+**Status:** Completed coursework  
 
 UNBOUND is a fictional streetwear T-shirt brand
 targeting college students interested in individuality
 and self-expression.
 
-My individual contributions include:
+#### My Contributions
 
-- Selecting the brand name and target audience.
-- Selecting the Rebel archetype and postmodernist design.
-- Developing and revising the storefront.
-- Researching competing clothing brands.
-- Creating two storefront layouts.
-- Implementing size selection and quantity validation.
-- Implementing automatic price calculations.
-- Implementing simulated checkout.
-- Implementing persistent order history.
-- Addressing accessibility and color contrast concerns.
-- Improving product messaging.
-- Managing GitHub branches, issues, and pull requests.
+- Selected the brand name and target audience.
+- Selected the Rebel archetype and postmodernist design.
+- Developed and revised the storefront.
+- Researched competing clothing brands.
+- Created two storefront layouts.
+- Implemented product size selection.
+- Implemented quantity validation.
+- Implemented automatic price calculations.
+- Implemented simulated checkout.
+- Implemented persistent order history.
+- Addressed accessibility and color contrast concerns.
+- Improved product messaging.
+- Managed GitHub branches, issues, and pull requests.
 
-### Project Outcome
+#### Outcome
 
-The storefront includes two responsive layouts with
-shared purchasing functionality.
+The storefront contains two responsive layouts
+with shared purchasing functionality.
 
-The demonstration includes size selection, quantity
-validation, automatic totals, simulated checkout,
-and persistent order history using browser storage.
+The Review 3 implementation was reported to have
+passed all 34 automated tests.
 
-The Review 3 implementation was reported to have passed
-34 automated tests.
-
-Layout B was selected as the preferred UNBOUND storefront
-because its purchasing controls were easier to locate.
+Layout B was selected as the preferred UNBOUND
+storefront because its purchasing controls were
+easier to locate.
 
 UNBOUND is a demonstration project. No real payments
 or shipments occur.
 
-### Project Evidence
+#### Project Evidence
 
 - [Repository](https://github.com/njd54/is117-brand-studio)
 - [Live Layout A](https://njd54.github.io/is117-brand-studio/public/index.html)
 - [Live Layout B](https://njd54.github.io/is117-brand-studio/public/layout-b.html)
 - [Brand Specification](https://github.com/njd54/is117-brand-studio/blob/main/SPEC.md)
-- [Storefront Source Code](https://github.com/njd54/is117-brand-studio/blob/main/public/index.html)
+- [Source Code](https://github.com/njd54/is117-brand-studio/blob/main/public/index.html)
 - [Build and Testing Evidence](https://github.com/njd54/is117-brand-studio/blob/main/docs/build-ab.md)
 - [Product Messaging Revision](https://github.com/njd54/is117-brand-studio/issues/4)
 - [Review 3 Peer Feedback](https://github.com/njd54/is117-brand-studio/issues/8)
 
 ### CampusFuel — Group Business Research
 
-**Course:** IS117
+**Course:** IS117  
+**Project Type:** Collaborative Project  
+**Semester:** Fall 2026  
+**Status:** Research completed — development in progress  
 
-**Project type:** Collaborative project
+CampusFuel is a fictional campus café designed
+to provide affordable food, coffee, convenient
+ordering, and a study-friendly environment.
 
-**Semester:** Fall 2026
-
-**Status:** Research completed — development planned
-
-CampusFuel is a fictional campus café designed to
-provide affordable food, coffee, convenient ordering,
-and a study-friendly environment for college students.
-
-**Team members:**
+#### Team Members
 
 - Nicholas Duarte
 - Abhinav Anipeddi
 
-My individual contributions include:
+#### My Contributions
 
-- Proposing the CampusFuel business concept.
-- Researching Starbucks, Dunkin', and Wawa.
-- Examining existing mobile ordering experiences.
-- Identifying features relevant to college students.
-- Creating individual research documentation.
-- Collaborating on the combined group research.
+- Proposed the CampusFuel business concept.
+- Researched Starbucks, Dunkin', and Wawa.
+- Examined existing mobile ordering experiences.
+- Identified features relevant to college students.
+- Created individual research documentation.
+- Collaborated on the combined group research.
 
-**Completed work:**
+#### Completed Work
 
 - Competitor research.
 - Target audience analysis.
 - Individual research documentation.
 - Collaborative business planning.
 
-**Planned work:**
+#### Planned Work
 
 - Mobile pickup ordering.
 - Student discounts.
@@ -369,14 +279,14 @@ My individual contributions include:
 - Allergen filters.
 - Study-friendly café features.
 
-These planned features are proposed improvements
-and are not presented as completed software functionality.
+The planned features are proposed functionality
+rather than completed software.
 
 The group project remains in progress. The existing
-case study and repository links will be retained and
-updated when additional team deliverables are completed.
+case study link will be retained and updated when
+additional team deliverables are completed.
 
-**Project evidence:**
+#### Project Evidence
 
 - [Repository](https://github.com/njd54/is117_group_business)
 - [Individual Research](https://github.com/njd54/is117_group_business/blob/main/research.md)
@@ -385,39 +295,39 @@ updated when additional team deliverables are completed.
 
 ### IT490 — Group Event Planner
 
-**Course:** IT490
+**Course:** IT490  
+**Project Type:** Collaborative Technical Project  
+**Semester:** Fall 2026  
 
-**Project type:** Collaborative technical project
+The Group Event Planner integrates external event
+data, user accounts, event recommendations, and
+social functionality.
 
-**Semester:** Fall 2026
+#### My Contributions
 
-**Status:** Academic team project
+- Developed backend functionality using PHP and MySQL.
+- Worked with RabbitMQ message-based communication.
+- Implemented scheduled Ticketmaster API data collection.
+- Developed event synchronization database operations.
+- Developed rule-based event recommendations.
+- Contributed to saved-event functionality.
+- Implemented user registration and friend-request features.
+- Troubleshot Linux services and database connectivity.
 
-The Group Event Planner is a collaborative application
-that integrates external event data, user accounts,
-event recommendations, and social functionality.
+#### System Architecture
 
-My individual contributions include:
-
-- Developing backend functionality using PHP and MySQL.
-- Working with RabbitMQ message-based communication.
-- Implementing scheduled Ticketmaster API data collection.
-- Developing database operations for event synchronization.
-- Developing rule-based event recommendations.
-- Contributing to saved-event functionality.
-- Implementing user registration and friend-request features.
-- Troubleshooting Linux services and database connectivity.
+Frontend <-> RabbitMQ <-> Backend / Database
 
 The application uses a message-based architecture
-that separates the frontend, RabbitMQ broker,
+that separates the frontend, message broker,
 backend services, and database.
 
-**Technologies:**
+#### Technologies
 
 PHP, MySQL, RabbitMQ, Ticketmaster Discovery API,
 Linux, Apache, Git, and GitHub.
 
-**Project evidence:**
+#### Project Evidence
 
 - [Team Repository](https://github.com/AlizehHussain/rabbitmqphp_example)
 
@@ -455,7 +365,32 @@ Linux, Apache, Git, and GitHub.
 
 - [GitHub](https://github.com/njd54)
 - [LinkedIn](https://www.linkedin.com/in/nicholas-duarte-2028722aa/)
-- [Professional Résumé Draft](https://njd54.github.io/is117_career/resume.html)
+- [Résumé](https://njd54.github.io/is117_career/resume.html)
+
+## Career Research
+
+My career research examines software development
+roles, technical responsibilities, employer
+expectations, and relevant academic project evidence.
+
+My preferred career direction is Backend Development.
+
+My IT490 Event Planner demonstrates relevant
+experience with databases, server-side programming,
+message-based communication, and API integration.
+
+My UNBOUND project demonstrates my understanding
+of user-facing applications, responsive design,
+accessibility, and software development workflows.
+
+The original research, employer sources, and
+research-to-portfolio decisions are preserved in:
+
+- [Career Research Documentation](docs/research.md)
+- [Career Research Website](https://njd54.github.io/is117_career/research.html)
+
+The full personal career reflection remains private
+and is submitted through Canvas.
 
 ## Repository Structure
 
@@ -471,23 +406,6 @@ Linux, Apache, Git, and GitHub.
         ├── build-ab.md
         └── improve.md
 
-Additional previously created research and planning
-documents are preserved in the repository.
-
-### File Purposes
-
-| File | Purpose |
-| --- | --- |
-| index.html | Layout A — Project-first portfolio |
-| layout-b.html | Layout B — Résumé-first portfolio |
-| styles.css | Shared styling and responsive design |
-| resume.html | Professional and printable résumé draft |
-| research.html | Career research webpage |
-| docs/research.md | Detailed career research documentation |
-| docs/build-ab.md | Portfolio comparison and verification record |
-| docs/improve.md | Review 4 improvement and retest documentation |
-| README.md | Repository overview and project documentation |
-
 ## Running Locally
 
 Clone the repository:
@@ -499,377 +417,71 @@ Start a local development server:
 
     python -m http.server 8000
 
-Open the following pages in a web browser:
+Open the following pages:
 
 - Layout A: http://localhost:8000/index.html
 - Layout B: http://localhost:8000/layout-b.html
 - Résumé: http://localhost:8000/resume.html
 - Career Research: http://localhost:8000/research.html
 
-## Previous Portfolio Testing and Verification
+## Previous Portfolio Verification
 
-Both layouts were previously evaluated using the same
-functionality tasks.
+The previous portfolio build reported nine out
+of nine local functionality checks passed.
 
-The initial local checks were reported as nine out of
-nine passed.
+Desktop, mobile, keyboard navigation, and Lighthouse
+checks were previously marked complete.
 
-| Usability Task | Layout A | Layout B |
-| --- | --- | --- |
-| Load page and shared stylesheet | Pass | Pass |
-| Locate and open the résumé | Pass | Pass |
-| Find the UNBOUND case study | Pass | Pass |
-| Find the CampusFuel case study | Pass | Pass |
-| Identify individual contributions | Pass | Pass |
-| Open project repository links | Pass | Pass |
-| Open GitHub and LinkedIn profiles | Pass | Pass |
-| Switch between portfolio layouts | Pass | Pass |
-| Open career research | Pass | Pass |
+Exact Lighthouse scores were not recorded.
 
-Mobile, keyboard navigation, and Lighthouse checks were
-previously marked complete in the project checklist.
-
-Exact Lighthouse scores and individual accessibility
-findings were not recorded here.
-
-These results describe the previous portfolio build,
-not the latest Review 4 revision.
-
-### Previous Peer Feedback and Revision
-
-- [Peer Review Issue #4](https://github.com/njd54/is117_career/issues/4)
-- Reviewer: PazuAvalon.
-- Feedback: Both layouts made the required information discoverable.
-- Layout A was preferred for its project cards.
-- Layout B made qualifications easier to locate.
-- Decision: Fix the résumé button prominence in Layout A.
-- Revision: Move the résumé button first in the hero and apply the primary button style.
-- Issue status: Closed, as reported by the author.
-- Retest: A separate reviewer confirmation was not documented.
-
-See [docs/build-ab.md](docs/build-ab.md) for the previous
-comparison, verification record, and layout decision.
-
----
-
-# Original Career Research — November 2026
-
-## Project Overview
-
-This repository documents my career research and planning
-for my individual IS117 portfolio project at NJIT.
-
-My original research compared Forward Deployed Engineering
-and Backend Development to understand the responsibilities,
-technical skills, and expectations of each career.
-
-My goal was to use original employer job descriptions
-to identify which skills I could demonstrate through
-coursework and which skills I should continue developing.
-
-Although both careers interest me, I am currently more
-interested in backend development because I enjoy working
-with databases, APIs, server-side logic, and communication
-between application components.
-
-This research helped guide the design and content
-of my professional portfolio.
-
-## Research Question
-
-How do Forward Deployed Engineer and Backend Developer
-responsibilities differ, and what evidence from my
-existing projects could demonstrate relevant skills
-to potential employers?
-
-## Careers Being Compared
-
-### Forward Deployed Engineer (FDE)
-
-Forward Deployed Engineers work with clients to
-understand technical problems and develop software
-solutions that address specific business needs.
-
-Their responsibilities can include system integration,
-software development, client collaboration, deployment,
-and troubleshooting.
-
-**Employer researched:** Provectus
-
-**Position:** Associate Forward Deployed Engineer
-
-**Original source:**
-
-https://jobs.lever.co/provectus/62394851-693e-47fe-a86c-f8d9acf43ec2
-
-**Date checked:** November 11, 2026
-
-The Provectus role emphasizes developing AI-powered
-applications, understanding client requirements,
-and helping deploy technical solutions.
-
-### Backend Developer
-
-Backend developers work on the systems that support
-applications, including APIs, databases, business logic,
-security, and server-side performance.
-
-**Employer researched:** Ketryx
-
-**Position:** Backend Engineer
-
-**Original source:**
-
-https://job-boards.greenhouse.io/ketryx/jobs/5192824008
-
-**Date checked:** November 11, 2026
-
-The Ketryx role emphasizes backend APIs, PostgreSQL
-databases, testing, and application reliability.
-
-## Existing Project Evidence
-
-### IS117 — UNBOUND Brand Studio
-
-This project involved creating and improving a
-T-shirt brand website using HTML, CSS, and JavaScript.
-
-Relevant experience includes:
-
-- Designing and implementing web interfaces.
-- Improving responsive layouts and visual presentation.
-- Investigating accessibility and color contrast.
-- Using GitHub for version control and peer feedback.
-
-Although this project focuses on frontend development,
-it demonstrates my understanding of how users interact
-with web applications and how frontend systems support
-the overall user experience.
-
-### IT490 — Group Event Planner
-
-This project involves developing an event-planning
-application with PHP, MySQL, RabbitMQ, and the
-Ticketmaster API.
-
-Relevant backend and system integration experience includes:
-
-- Implementing server-side application logic.
-- Working with relational databases.
-- Processing messages through RabbitMQ.
-- Integrating external API data.
-- Debugging application communication and database operations.
-
-This project relates to Backend Development because
-it involves database operations, server-side functionality,
-and communication between application components.
-
-It also relates to Forward Deployed Engineering because
-it involves integrating multiple technologies and
-troubleshooting technical problems to build a
-functioning application.
-
-However, this project does not currently demonstrate
-direct client collaboration or production AI deployment.
-
-## Initial Research Direction
-
-The Forward Deployed Engineer role emphasizes client
-collaboration, software integration, AI-powered
-applications, and deployment.
-
-The Backend Developer role emphasizes APIs, database
-operations, testing, and reliable application behavior.
-
-Both careers require programming, problem-solving,
-and an understanding of how software systems communicate.
-
-Based on my research and coursework experience,
-I am currently more interested in backend development.
-
-These observations suggest that my portfolio should
-demonstrate both my technical backend contributions
-and my broader understanding of application development.
-
-This is a proposed career direction, not a claim
-that all required professional skills have already
-been demonstrated.
-
-## Research-to-Portfolio Decisions
-
-### Decision 1: Highlight Backend Architecture
-
-**Research finding:** The Ketryx Backend Engineer role
-emphasizes API development, database operations,
-and reliable application behavior.
-
-**Portfolio decision:** Create a technical case study
-for my IT490 Event Planner project that explains how
-the frontend, RabbitMQ broker, backend, and database
-communicate.
-
-**Planned verification:** Review the application code
-and confirm that the architecture diagram accurately
-represents the implementation.
-
-### Decision 2: Demonstrate System Integration
-
-**Research finding:** The Provectus Forward Deployed
-Engineer role emphasizes understanding technical
-requirements, integrating software, and developing
-practical solutions.
-
-**Portfolio decision:** Explain how my Event Planner
-project integrates RabbitMQ, MySQL, PHP, and external
-API data.
-
-**Planned verification:** Document a real technical
-problem encountered during development, the
-troubleshooting process, and the resulting outcome.
-
-### Decision 3: Include User-Facing Project Evidence
-
-**Research finding:** Both engineering careers benefit
-from understanding how technical systems support
-real applications.
-
-**Portfolio decision:** Include my IS117 UNBOUND
-project to demonstrate web interface development,
-responsive design, and accessibility improvements.
-
-**Planned verification:** Review the published website,
-verify the relevant source code, and confirm that
-any screenshots accurately represent the project.
-
-## Research Verification
-
-Research findings will be checked against original
-employer postings.
-
-The public documentation distinguishes:
-
-- Employer-stated requirements and responsibilities.
-- My interpretations and assumptions.
-- Existing project evidence.
-- Proposed portfolio improvements.
-- Planned checks versus completed verification.
-
-The Provectus job description was available through
-indexed employer information, but the complete
-original posting could not be independently retrieved
-during the research review.
-
-Application availability and work-authorization
-requirements remain unverified.
-
-More detailed research findings are available in
-[docs/research.md](docs/research.md).
+The previous results are documented in
+[docs/build-ab.md](docs/build-ab.md).
 
 ## AI Assistance
 
-### Career Research Assistance
-
-ChatGPT was used to help locate job descriptions,
-organize research, compare career responsibilities,
-and draft documentation.
-
-I am responsible for checking claims against original
-sources, reviewing the content, and verifying the
-accuracy of the final work.
-
-### Portfolio Build Assistance
-
 ChatGPT assisted with:
 
-- Brainstorming portfolio layouts.
-- Generating HTML and CSS code.
-- Organizing project case studies.
-- Drafting a professional résumé.
-- Structuring portfolio documentation.
-- Recommending accessibility improvements.
-- Preparing usability testing procedures.
+- Career research organization.
+- Portfolio layout planning.
+- HTML and CSS development.
+- Project case study organization.
+- Résumé drafting.
+- Accessibility improvements.
+- Peer feedback evaluation.
+- Quick Links implementation.
+- Project documentation.
 
 I provided my academic project information,
-career interests, GitHub repositories, and
-professional profile links.
+career interests, professional profile links,
+and GitHub repositories.
 
-I delegated the initial portfolio layout design
-to ChatGPT and am responsible for reviewing the
-generated content, implementing the files,
-verifying functionality, and documenting actual
-testing results.
-
-### Review 4 Assistance
-
-ChatGPT assisted with:
-
-- Planning a centralized Quick Links section.
-- Updating both portfolio layouts.
-- Developing responsive CSS styling.
-- Organizing professional resources.
-- Updating project descriptions.
-- Preparing improvement documentation.
-- Preparing verification and retest procedures.
-
-I am responsible for reviewing the implementation,
-evaluating the actual peer feedback, verifying the
-website, and documenting the reviewer retest.
-
-The résumé draft is based on academic project
-experience and technical coursework.
+I am responsible for reviewing the generated
+content, verifying functionality, and ensuring
+that the portfolio accurately represents my work.
 
 No employment history, GPA, graduation date,
 or professional certifications were invented.
 
-## Project Status
+## Review 4 Implementation Checklist
 
-### November 2026 — Career Research
+- [x] Receive peer feedback.
+- [x] Evaluate feedback with AI assistance.
+- [x] Select feedback decision: Fix.
+- [x] Select final portfolio layout.
+- [x] Prepare Quick Links for Layout A.
+- [x] Prepare Quick Links for Layout B.
+- [x] Prepare responsive styling.
+- [x] Update project case studies.
+- [x] Identify unfinished group project work.
+- [x] Preserve both portfolio layouts.
+- [x] Document improvement.
+- [x] Link peer feedback issue.
+- [x] Prepare verification and retest procedure.
+- [x] Prepare Canvas submission link.
 
-- [x] Initial career research.
-- [x] Original employer sources documented.
-- [x] Research-to-portfolio decisions.
-- [x] Career direction identified.
-
-### December 2026 — Portfolio Build
-
-- [x] Career research documentation.
-- [x] Layout A and Layout B.
-- [x] Shared responsive stylesheet.
-- [x] UNBOUND, CampusFuel, and IT490 case studies.
-- [x] Professional résumé draft.
-- [x] GitHub and LinkedIn links.
-- [x] Build A/B documentation prepared.
-- [x] Local functionality testing (9/9 reported passed).
-- [x] Desktop and mobile verification (reported).
-- [x] Accessibility testing (reported).
-- [x] GitHub Pages publication (reported).
-- [x] Previous peer feedback and issue closure.
-- [x] Previous final layout selection: Layout A.
-
-### December 2026 — Review 4 Improve
-
-- [x] Identify proposed portfolio improvement.
-- [x] Prepare Quick Links section for Layout A.
-- [x] Prepare Quick Links section for Layout B.
-- [x] Prepare responsive Quick Links styling.
-- [x] Update project case study information.
-- [x] Prepare README improvement section.
-- [ ] Complete detailed improvement record.
-- [ ] Receive Review 4 peer feedback issue.
-- [ ] Confirm feedback decision.
-- [ ] Verify desktop and mobile layouts.
-- [ ] Verify all internal and external links.
-- [ ] Verify project dates and claims.
-- [ ] Commit changes with issue reference.
-- [ ] Publish latest revision.
-- [ ] Complete reviewer retest.
-- [ ] Document reviewer confirmation.
-- [ ] Close peer feedback issue.
-- [ ] Submit Improve section through Canvas.
-
-The full personal career reflection and private
-eligibility information will be submitted through
-Canvas rather than published here.
+Publication, verification results, and reviewer
+confirmation are tracked through Issue #5 and
+the repository commit history.
 
 ## Assignment Documentation
 
@@ -877,7 +489,7 @@ Canvas rather than published here.
 - [Build A/B Project Record](docs/build-ab.md)
 - [Review 4 — Improve](#improve)
 - [Detailed Improvement Record](docs/improve.md)
-- [Portfolio Repository](https://github.com/njd54/is117_career)
+- [Peer Feedback](https://github.com/njd54/is117_career/issues/5)
 
 ---
 
