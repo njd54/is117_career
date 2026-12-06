@@ -5,14 +5,15 @@
 **Course:** IS117  
 **Semester:** Fall 2026  
 
-## Portfolio Build — December 2026
+## Portfolio Overview
 
 This repository contains my career research and professional
 portfolio developed for IS117 at the New Jersey Institute
 of Technology.
 
-The portfolio builds upon my original research comparing
-Forward Deployed Engineering and Backend Development.
+My preferred career direction is Backend Development because
+of my interest in databases, APIs, server-side programming,
+and system integration.
 
 My goal is to demonstrate my academic project experience,
 technical skills, individual contributions, and professional
@@ -27,7 +28,179 @@ career interests through a responsive and accessible portfolio.
 | Résumé Draft | [View Résumé](https://njd54.github.io/is117_career/resume.html) |
 | Career Research | [View Research](https://njd54.github.io/is117_career/research.html) |
 
-Both layouts were reported published on GitHub Pages. The latest résumé-button deployment has not been independently verified.
+Both portfolio layouts were previously published through
+GitHub Pages. Publication of the latest Review 4 changes
+is pending.
+
+## Improve
+
+### Review 4 — Portfolio Improvement
+
+**Date:** December 6, 2026
+
+**Selected layout:** Layout A — Project-first
+
+**Improvement:** Centralized Quick Links and portfolio navigation.
+
+**Status:** Implementation prepared; peer feedback, publication,
+and reviewer retesting pending.
+
+### Improvement Goal
+
+The portfolio previously distributed important resources
+across multiple sections of the website.
+
+Although the résumé, professional profiles, case studies,
+and repositories were available, visitors could benefit
+from having a centralized location for these resources.
+
+The purpose of this improvement is to reduce the amount
+of navigation required to locate important portfolio
+information.
+
+### Peer Feedback
+
+The Review 4 peer feedback issue is pending.
+
+The reviewer will evaluate the ability to locate:
+
+- My target career role.
+- The UNBOUND individual case study.
+- The CampusFuel group case study.
+- My individual project contributions.
+- My résumé.
+- My GitHub profile.
+- My LinkedIn profile.
+- The required project repositories.
+
+The actual reviewer observations and GitHub issue reference
+will be added after the review is received.
+
+### Feedback Decision
+
+**Proposed decision:** Fix.
+
+A centralized navigation section is a practical improvement
+because it allows visitors to access important information
+without searching through multiple sections.
+
+The proposed decision will be confirmed against the actual
+peer feedback once the GitHub issue is posted.
+
+### Implemented Improvement
+
+A dedicated Quick Links section has been prepared for
+both portfolio layouts.
+
+The section contains three categories:
+
+#### Professional Resources
+
+- Résumé.
+- GitHub profile.
+- LinkedIn profile.
+- Career research.
+
+#### Project Case Studies
+
+- UNBOUND — Individual Project.
+- CampusFuel — Group Project.
+- IT490 — Group Event Planner.
+
+#### GitHub Repositories
+
+- Career Portfolio repository.
+- UNBOUND repository.
+- CampusFuel repository.
+- IT490 team repository.
+
+Additional improvements include:
+
+- Adding Quick Links to the main navigation.
+- Adding direct navigation to individual case studies.
+- Providing consistent resources across both layouts.
+- Improving keyboard focus visibility.
+- Providing larger clickable links.
+- Supporting desktop, tablet, and mobile screen sizes.
+- Updating the UNBOUND case study.
+- Clearly distinguishing completed and planned group work.
+
+### Files Changed
+
+| File | Improvement |
+| --- | --- |
+| index.html | Added Quick Links and updated project information |
+| layout-b.html | Added equivalent resources while preserving the résumé-first layout |
+| styles.css | Added responsive Quick Links styling and navigation improvements |
+| README.md | Added Review 4 improvement documentation |
+| docs/improve.md | Detailed improvement and verification record |
+
+### Before and After
+
+| Before | After |
+| --- | --- |
+| Important resources distributed across multiple sections | Centralized Quick Links section |
+| Repository links located inside individual case studies | Repository links grouped together |
+| Visitors navigate through the project section | Direct links to individual case studies |
+| Professional resources located in separate areas | Résumé and profiles grouped together |
+| No dedicated portfolio directory | Clearly labeled portfolio directory |
+
+### Final Layout Selection
+
+Layout A remains my preferred portfolio layout because
+it emphasizes practical project experience and individual
+technical contributions.
+
+This is particularly relevant to my interest in backend
+development because employers can easily locate examples
+of my technical work.
+
+Layout B remains available as an alternative for visitors
+who prefer reviewing qualifications and résumé information
+before examining project case studies.
+
+Both layouts retain equivalent project information and
+professional resources.
+
+The Review 4 retest will help confirm whether this layout
+selection and the navigation improvement meet visitor needs.
+
+### Review 4 Evidence
+
+- [Portfolio Repository](https://github.com/njd54/is117_career)
+- [Live Layout A](https://njd54.github.io/is117_career/)
+- [Live Layout B](https://njd54.github.io/is117_career/layout-b.html)
+- [Detailed Improvement Record](docs/improve.md)
+- [Previous Build A/B Record](docs/build-ab.md)
+
+**Peer feedback issue:** Pending.
+
+**Improvement commit:** Pending.
+
+**Reviewer retest:** Pending.
+
+### Review 4 Verification
+
+| Verification Task | Status |
+| --- | --- |
+| Locate target career role | Pending |
+| Locate Quick Links | Pending |
+| Open résumé | Pending |
+| Open GitHub profile | Pending |
+| Open LinkedIn profile | Pending |
+| Locate UNBOUND case study | Pending |
+| Locate CampusFuel case study | Pending |
+| Identify individual contributions | Pending |
+| Open all repository links | Pending |
+| Switch between both layouts | Pending |
+| Verify desktop layout | Pending |
+| Verify mobile layout | Pending |
+| Verify keyboard navigation | Pending |
+| Verify dates and project claims | Pending |
+| Confirm GitHub Pages deployment | Pending |
+| Complete reviewer retest | Pending |
+
+The results will be updated after the checks are performed.
 
 ## Build A/B Project Record
 
@@ -76,22 +249,34 @@ examining detailed project case studies.
 | Content hierarchy | Projects first | Qualifications first |
 | Color palette | Navy and white | Navy and white |
 | Responsive design | Stacked cards | Stacked navigation and content |
+| Quick Links | Centralized directory | Centralized directory |
 
-Both layouts contain equivalent project information
-and were evaluated using the same usability tasks.
+Both layouts contain equivalent project information.
 
-### Final Layout Selection
+### Previous Layout Selection
 
-I selected **Layout A — Project-first** because it makes project
+I previously selected Layout A because it makes project
 experience and individual contributions easier to discover.
-My peer reviewer also preferred Layout A, while noting that
-Layout B makes the résumé and technical skills easier to locate.
-The feedback-based revision promotes the résumé button in the
-Layout A hero without changing the project case studies.
+
+My previous peer reviewer also preferred Layout A, while
+noting that Layout B makes the résumé and technical skills
+easier to locate.
+
+The previous feedback-based revision promoted the résumé
+button in the Layout A hero without changing the project
+case studies.
 
 ## Featured Projects
 
 ### UNBOUND — Brand Studio
+
+**Course:** IS117
+
+**Project type:** Individual project
+
+**Semester:** Fall 2026
+
+**Status:** Completed coursework
 
 UNBOUND is a fictional streetwear T-shirt brand
 targeting college students interested in individuality
@@ -103,21 +288,53 @@ My individual contributions include:
 - Selecting the Rebel archetype and postmodernist design.
 - Developing and revising the storefront.
 - Researching competing clothing brands.
+- Creating two storefront layouts.
+- Implementing size selection and quantity validation.
+- Implementing automatic price calculations.
+- Implementing simulated checkout.
+- Implementing persistent order history.
 - Addressing accessibility and color contrast concerns.
 - Improving product messaging.
 - Managing GitHub branches, issues, and pull requests.
 
-The storefront includes a responsive interface,
-product size selection, and demo shopping bag functionality.
+### Project Outcome
 
-**Project evidence:**
+The storefront includes two responsive layouts with
+shared purchasing functionality.
+
+The demonstration includes size selection, quantity
+validation, automatic totals, simulated checkout,
+and persistent order history using browser storage.
+
+The Review 3 implementation was reported to have passed
+34 automated tests.
+
+Layout B was selected as the preferred UNBOUND storefront
+because its purchasing controls were easier to locate.
+
+UNBOUND is a demonstration project. No real payments
+or shipments occur.
+
+### Project Evidence
 
 - [Repository](https://github.com/njd54/is117-brand-studio)
+- [Live Layout A](https://njd54.github.io/is117-brand-studio/public/index.html)
+- [Live Layout B](https://njd54.github.io/is117-brand-studio/public/layout-b.html)
 - [Brand Specification](https://github.com/njd54/is117-brand-studio/blob/main/SPEC.md)
 - [Storefront Source Code](https://github.com/njd54/is117-brand-studio/blob/main/public/index.html)
+- [Build and Testing Evidence](https://github.com/njd54/is117-brand-studio/blob/main/docs/build-ab.md)
 - [Product Messaging Revision](https://github.com/njd54/is117-brand-studio/issues/4)
+- [Review 3 Peer Feedback](https://github.com/njd54/is117-brand-studio/issues/8)
 
 ### CampusFuel — Group Business Research
+
+**Course:** IS117
+
+**Project type:** Collaborative project
+
+**Semester:** Fall 2026
+
+**Status:** Research completed — development planned
 
 CampusFuel is a fictional campus café designed to
 provide affordable food, coffee, convenient ordering,
@@ -155,6 +372,10 @@ My individual contributions include:
 These planned features are proposed improvements
 and are not presented as completed software functionality.
 
+The group project remains in progress. The existing
+case study and repository links will be retained and
+updated when additional team deliverables are completed.
+
 **Project evidence:**
 
 - [Repository](https://github.com/njd54/is117_group_business)
@@ -163,6 +384,14 @@ and are not presented as completed software functionality.
 - [Individual Research Commit](https://github.com/njd54/is117_group_business/commit/4228090be62e2b6e78cfe0f2116a9fbacf667378)
 
 ### IT490 — Group Event Planner
+
+**Course:** IT490
+
+**Project type:** Collaborative technical project
+
+**Semester:** Fall 2026
+
+**Status:** Academic team project
 
 The Group Event Planner is a collaborative application
 that integrates external event data, user accounts,
@@ -239,7 +468,8 @@ Linux, Apache, Git, and GitHub.
     ├── README.md
     └── docs/
         ├── research.md
-        └── build-ab.md
+        ├── build-ab.md
+        └── improve.md
 
 Additional previously created research and planning
 documents are preserved in the repository.
@@ -252,9 +482,10 @@ documents are preserved in the repository.
 | layout-b.html | Layout B — Résumé-first portfolio |
 | styles.css | Shared styling and responsive design |
 | resume.html | Professional and printable résumé draft |
-| research.html | Original career research webpage |
+| research.html | Career research webpage |
 | docs/research.md | Detailed career research documentation |
 | docs/build-ab.md | Portfolio comparison and verification record |
+| docs/improve.md | Review 4 improvement and retest documentation |
 | README.md | Repository overview and project documentation |
 
 ## Running Locally
@@ -275,10 +506,13 @@ Open the following pages in a web browser:
 - Résumé: http://localhost:8000/resume.html
 - Career Research: http://localhost:8000/research.html
 
-## Portfolio Testing and Verification
+## Previous Portfolio Testing and Verification
 
-Both layouts were evaluated using the same functionality tasks.
-The initial local checks were reported as nine out of nine passed.
+Both layouts were previously evaluated using the same
+functionality tasks.
+
+The initial local checks were reported as nine out of
+nine passed.
 
 | Usability Task | Layout A | Layout B |
 | --- | --- | --- |
@@ -292,25 +526,29 @@ The initial local checks were reported as nine out of nine passed.
 | Switch between portfolio layouts | Pass | Pass |
 | Open career research | Pass | Pass |
 
-Mobile, keyboard navigation, and Lighthouse checks were marked
-complete in the project checklist. Exact Lighthouse scores and
-individual accessibility findings were not recorded here.
+Mobile, keyboard navigation, and Lighthouse checks were
+previously marked complete in the project checklist.
 
-### Peer Feedback and Revision
+Exact Lighthouse scores and individual accessibility
+findings were not recorded here.
+
+These results describe the previous portfolio build,
+not the latest Review 4 revision.
+
+### Previous Peer Feedback and Revision
 
 - [Peer Review Issue #4](https://github.com/njd54/is117_career/issues/4)
 - Reviewer: PazuAvalon.
 - Feedback: Both layouts made the required information discoverable.
-  Layout A was preferred for its project cards; Layout B made
-  qualifications easier to locate.
+- Layout A was preferred for its project cards.
+- Layout B made qualifications easier to locate.
 - Decision: Fix the résumé button prominence in Layout A.
-- Revision: Move the résumé button first in the hero and apply the
-  primary button style, retaining the project navigation.
+- Revision: Move the résumé button first in the hero and apply the primary button style.
 - Issue status: Closed, as reported by the author.
-- Retest: A separate reviewer confirmation has not been documented.
+- Retest: A separate reviewer confirmation was not documented.
 
-See [docs/build-ab.md](docs/build-ab.md) for the full comparison,
-verification record, and final layout decision.
+See [docs/build-ab.md](docs/build-ab.md) for the previous
+comparison, verification record, and layout decision.
 
 ---
 
@@ -321,12 +559,12 @@ verification record, and final layout decision.
 This repository documents my career research and planning
 for my individual IS117 portfolio project at NJIT.
 
-I am comparing Forward Deployed Engineering (FDE) and
-Backend Development to understand the responsibilities,
+My original research compared Forward Deployed Engineering
+and Backend Development to understand the responsibilities,
 technical skills, and expectations of each career.
 
-My goal is to use original employer job descriptions
-to identify which skills I can demonstrate through
+My goal was to use original employer job descriptions
+to identify which skills I could demonstrate through
 coursework and which skills I should continue developing.
 
 Although both careers interest me, I am currently more
@@ -334,8 +572,8 @@ interested in backend development because I enjoy working
 with databases, APIs, server-side logic, and communication
 between application components.
 
-This research will help guide the design and content
-of my future professional portfolio.
+This research helped guide the design and content
+of my professional portfolio.
 
 ## Research Question
 
@@ -360,7 +598,8 @@ and troubleshooting.
 
 **Position:** Associate Forward Deployed Engineer
 
-**Original source:**  
+**Original source:**
+
 https://jobs.lever.co/provectus/62394851-693e-47fe-a86c-f8d9acf43ec2
 
 **Date checked:** November 11, 2026
@@ -379,7 +618,8 @@ security, and server-side performance.
 
 **Position:** Backend Engineer
 
-**Original source:**  
+**Original source:**
+
 https://job-boards.greenhouse.io/ketryx/jobs/5192824008
 
 **Date checked:** November 11, 2026
@@ -451,7 +691,7 @@ These observations suggest that my portfolio should
 demonstrate both my technical backend contributions
 and my broader understanding of application development.
 
-This is a proposed portfolio direction, not a claim
+This is a proposed career direction, not a claim
 that all required professional skills have already
 been demonstrated.
 
@@ -559,6 +799,22 @@ generated content, implementing the files,
 verifying functionality, and documenting actual
 testing results.
 
+### Review 4 Assistance
+
+ChatGPT assisted with:
+
+- Planning a centralized Quick Links section.
+- Updating both portfolio layouts.
+- Developing responsive CSS styling.
+- Organizing professional resources.
+- Updating project descriptions.
+- Preparing improvement documentation.
+- Preparing verification and retest procedures.
+
+I am responsible for reviewing the implementation,
+evaluating the actual peer feedback, verifying the
+website, and documenting the reviewer retest.
+
 The résumé draft is based on academic project
 experience and technical coursework.
 
@@ -569,12 +825,10 @@ or professional certifications were invented.
 
 ### November 2026 — Career Research
 
-Initial career research comparing Forward Deployed
-Engineering and Backend Development was documented.
-
-Original employer sources, research findings,
-portfolio decisions, and verification limitations
-have been preserved.
+- [x] Initial career research.
+- [x] Original employer sources documented.
+- [x] Research-to-portfolio decisions.
+- [x] Career direction identified.
 
 ### December 2026 — Portfolio Build
 
@@ -587,14 +841,31 @@ have been preserved.
 - [x] Build A/B documentation prepared.
 - [x] Local functionality testing (9/9 reported passed).
 - [x] Desktop and mobile verification (reported).
-- [x] Accessibility testing (reported; exact scores not recorded).
-- [x] External link verification (initial local checks).
+- [x] Accessibility testing (reported).
 - [x] GitHub Pages publication (reported).
-- [x] Peer feedback and issue closure.
-- [x] Feedback-based revision prepared.
-- [x] Final layout selection: Layout A.
-- [ ] Confirm latest revision deployment and document peer retest.
-- [ ] Canvas submission.
+- [x] Previous peer feedback and issue closure.
+- [x] Previous final layout selection: Layout A.
+
+### December 2026 — Review 4 Improve
+
+- [x] Identify proposed portfolio improvement.
+- [x] Prepare Quick Links section for Layout A.
+- [x] Prepare Quick Links section for Layout B.
+- [x] Prepare responsive Quick Links styling.
+- [x] Update project case study information.
+- [x] Prepare README improvement section.
+- [ ] Complete detailed improvement record.
+- [ ] Receive Review 4 peer feedback issue.
+- [ ] Confirm feedback decision.
+- [ ] Verify desktop and mobile layouts.
+- [ ] Verify all internal and external links.
+- [ ] Verify project dates and claims.
+- [ ] Commit changes with issue reference.
+- [ ] Publish latest revision.
+- [ ] Complete reviewer retest.
+- [ ] Document reviewer confirmation.
+- [ ] Close peer feedback issue.
+- [ ] Submit Improve section through Canvas.
 
 The full personal career reflection and private
 eligibility information will be submitted through
@@ -604,6 +875,8 @@ Canvas rather than published here.
 
 - [Career Research](docs/research.md)
 - [Build A/B Project Record](docs/build-ab.md)
+- [Review 4 — Improve](#improve)
+- [Detailed Improvement Record](docs/improve.md)
 - [Portfolio Repository](https://github.com/njd54/is117_career)
 
 ---

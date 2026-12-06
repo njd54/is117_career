@@ -19,6 +19,7 @@
 
       <nav aria-label="Main navigation">
         <a href="#about">About</a>
+        <a href="#quick-links">Quick Links</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="resume.html">Résumé</a>
@@ -29,6 +30,8 @@
   </header>
 
   <main id="main" class="container">
+
+    <!-- INTRODUCTION -->
 
     <section id="about" class="hero">
 
@@ -76,6 +79,143 @@
 
     </section>
 
+    <!-- REVIEW 4 QUICK LINKS -->
+
+    <section id="quick-links" class="section quick-links-section">
+
+      <p class="eyebrow">PORTFOLIO DIRECTORY</p>
+
+      <h2>Quick Links</h2>
+
+      <p class="section-intro">
+        Quickly access my résumé, professional profiles,
+        project case studies, and source code without
+        searching through the entire portfolio.
+      </p>
+
+      <div class="quick-links-grid">
+
+        <article class="quick-link-card">
+
+          <h3>Professional Resources</h3>
+
+          <p>
+            Learn more about my education, technical
+            background, and professional interests.
+          </p>
+
+          <ul>
+            <li>
+              <a href="resume.html">My Résumé</a>
+            </li>
+
+            <li>
+              <a href="https://github.com/njd54">
+                GitHub Profile
+              </a>
+            </li>
+
+            <li>
+              <a href="https://www.linkedin.com/in/nicholas-duarte-2028722aa/">
+                LinkedIn Profile
+              </a>
+            </li>
+
+            <li>
+              <a href="research.html">
+                Career Research
+              </a>
+            </li>
+          </ul>
+
+        </article>
+
+        <article class="quick-link-card">
+
+          <h3>Project Case Studies</h3>
+
+          <p>
+            Explore my academic projects and
+            individual technical contributions.
+          </p>
+
+          <ul>
+            <li>
+              <a href="#unbound">
+                UNBOUND — Individual Project
+              </a>
+            </li>
+
+            <li>
+              <a href="#campusfuel">
+                CampusFuel — Group Project
+              </a>
+            </li>
+
+            <li>
+              <a href="#event-planner">
+                IT490 — Event Planner
+              </a>
+            </li>
+          </ul>
+
+        </article>
+
+        <article class="quick-link-card">
+
+          <h3>GitHub Repositories</h3>
+
+          <p>
+            Access project documentation,
+            implementation, and development history.
+          </p>
+
+          <ul>
+            <li>
+              <a href="https://github.com/njd54/is117_career">
+                Career Portfolio Repository
+              </a>
+            </li>
+
+            <li>
+              <a href="https://github.com/njd54/is117-brand-studio">
+                UNBOUND Repository
+              </a>
+            </li>
+
+            <li>
+              <a href="https://github.com/njd54/is117_group_business">
+                CampusFuel Repository
+              </a>
+            </li>
+
+            <li>
+              <a href="https://github.com/AlizehHussain/rabbitmqphp_example">
+                IT490 Team Repository
+              </a>
+            </li>
+          </ul>
+
+        </article>
+
+      </div>
+
+      <div class="project-links">
+
+        <a href="index.html" aria-current="page">
+          Layout A — Project First
+        </a>
+
+        <a href="layout-b.html">
+          Layout B — Résumé First
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- PROJECT CASE STUDIES -->
+
     <section id="projects" class="section">
 
       <p class="eyebrow">SELECTED WORK</p>
@@ -92,7 +232,7 @@
 
         <!-- UNBOUND CASE STUDY -->
 
-        <article class="project-card">
+        <article id="unbound" class="project-card">
 
           <div class="project-banner unbound-banner">
             <span>UNBOUND</span>
@@ -108,7 +248,7 @@
             <h3>UNBOUND — Brand Studio</h3>
 
             <p class="project-type">
-              IS117 | Individual Project
+              IS117 | Individual Project | Fall 2026
             </p>
 
             <h4>Project Goal</h4>
@@ -123,6 +263,7 @@
             <h4>My Contributions</h4>
 
             <ul>
+
               <li>
                 Selected the Rebel archetype and
                 postmodernist visual direction.
@@ -140,6 +281,21 @@
               </li>
 
               <li>
+                Created two storefront layouts using
+                shared product content and purchasing logic.
+              </li>
+
+              <li>
+                Implemented size selection, quantity
+                validation, and automatic price calculations.
+              </li>
+
+              <li>
+                Implemented simulated checkout and
+                persistent order history using browser storage.
+              </li>
+
+              <li>
                 Addressed accessibility concerns
                 and improved product messaging.
               </li>
@@ -148,16 +304,31 @@
                 Managed revisions using GitHub
                 branches, issues, and pull requests.
               </li>
+
             </ul>
 
             <h4>Outcome</h4>
 
             <p>
-              A fictional storefront with a responsive
-              interface, size selection, and demo shopping
-              bag. The product description was revised
-              to better communicate individuality and
-              styling versatility.
+              Two functional storefront layouts were
+              published through GitHub Pages. Both layouts
+              share purchasing functionality, including
+              size selection, quantity validation,
+              automatic totals, simulated checkout,
+              and persistent order history.
+            </p>
+
+            <p>
+              The Review 3 implementation passed all
+              34 automated tests on December 3, 2026.
+              Layout B was selected as the preferred
+              storefront because its purchasing controls
+              were easier to locate.
+            </p>
+
+            <p>
+              UNBOUND is a demonstration project.
+              No real payments or shipments occur.
             </p>
 
             <h4>AI Assistance</h4>
@@ -165,16 +336,19 @@
             <p>
               ChatGPT assisted with code drafting,
               troubleshooting, research organization,
-              and product messaging. I selected the
-              brand direction and managed the
-              implementation and revisions.
+              automated test updates, and documentation.
+              I selected the brand direction, managed
+              implementation and revisions, and executed
+              the automated checks.
             </p>
 
             <div class="tags">
               <span>HTML</span>
               <span>CSS</span>
               <span>JavaScript</span>
+              <span>LocalStorage</span>
               <span>Accessibility</span>
+              <span>Playwright</span>
             </div>
 
             <div class="project-links">
@@ -183,12 +357,24 @@
                 Repository
               </a>
 
+              <a href="https://njd54.github.io/is117-brand-studio/public/index.html">
+                Live Layout A
+              </a>
+
+              <a href="https://njd54.github.io/is117-brand-studio/public/layout-b.html">
+                Live Layout B
+              </a>
+
               <a href="https://github.com/njd54/is117-brand-studio/blob/main/SPEC.md">
                 Research
               </a>
 
-              <a href="https://github.com/njd54/is117-brand-studio/issues/4">
-                Revision Record
+              <a href="https://github.com/njd54/is117-brand-studio/blob/main/docs/build-ab.md">
+                Build and Testing Evidence
+              </a>
+
+              <a href="https://github.com/njd54/is117-brand-studio/issues/8">
+                Peer Feedback
               </a>
 
               <a href="https://github.com/njd54/is117-brand-studio/blob/main/public/index.html">
@@ -203,7 +389,7 @@
 
         <!-- CAMPUSFUEL CASE STUDY -->
 
-        <article class="project-card">
+        <article id="campusfuel" class="project-card">
 
           <div class="project-banner campus-banner">
             <span>CampusFuel</span>
@@ -219,7 +405,7 @@
             <h3>CampusFuel — Group Business Project</h3>
 
             <p class="project-type">
-              IS117 | Collaborative Project
+              IS117 | Collaborative Project | Fall 2026
             </p>
 
             <h4>Project Goal</h4>
@@ -234,6 +420,7 @@
             <h4>My Contributions</h4>
 
             <ul>
+
               <li>
                 Proposed the CampusFuel business concept.
               </li>
@@ -257,6 +444,7 @@
                 Collaborated with Abhinav Anipeddi
                 on the group research documentation.
               </li>
+
             </ul>
 
             <h4>Completed Work</h4>
@@ -275,6 +463,15 @@
               filters, and a study-friendly café experience.
               These are proposed features rather than
               implemented functionality.
+            </p>
+
+            <h4>Project Status</h4>
+
+            <p>
+              Group development is still in progress.
+              This case study will retain the same project
+              link and be updated as additional team
+              deliverables are completed.
             </p>
 
             <h4>AI Assistance</h4>
@@ -315,7 +512,7 @@
 
         <!-- IT490 CASE STUDY -->
 
-        <article class="project-card">
+        <article id="event-planner" class="project-card">
 
           <div class="project-banner event-banner">
             <span>Event Planner</span>
@@ -331,7 +528,7 @@
             <h3>IT490 — Group Event Planner</h3>
 
             <p class="project-type">
-              IT490 | Backend Development
+              IT490 | Backend Development | Fall 2026
             </p>
 
             <h4>Project Goal</h4>
@@ -345,6 +542,7 @@
             <h4>My Contributions</h4>
 
             <ul>
+
               <li>
                 Developed backend functionality using PHP
                 and MySQL.
@@ -374,6 +572,7 @@
                 Troubleshot database, server, and
                 message-broker communication.
               </li>
+
             </ul>
 
             <h4>System Architecture</h4>
@@ -508,10 +707,11 @@
       <h2>Career Research</h2>
 
       <p>
-        My IS117 research examines the technical
-        responsibilities and skills associated with
-        Forward Deployed Engineering and Backend
-        Development.
+        My IS117 career research examines Frontend
+        Development and Forward Deployed Engineering.
+        My preferred career direction is Backend
+        Development because of my interest in databases,
+        server-side programming, and system integration.
       </p>
 
       <div class="project-links">
@@ -579,11 +779,25 @@
       <p>
         Layout B presents the same portfolio content
         using a résumé-first structure. Both layouts
-        will be evaluated using the same navigation
-        and usability checks.
+        provide access to the same professional resources,
+        case studies, and repositories.
+      </p>
+
+      <h3>Review 4 — Portfolio Improvement</h3>
+
+      <p>
+        A dedicated Quick Links section provides a
+        centralized location for my résumé, professional
+        profiles, project case studies, and repositories.
+        This improvement is intended to reduce the time
+        required to locate important portfolio resources.
       </p>
 
       <div class="project-links">
+
+        <a href="#quick-links">
+          View Quick Links
+        </a>
 
         <a href="layout-b.html">
           View Layout B
