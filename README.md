@@ -25,6 +25,7 @@ skills, individual contributions, and professional interests.
 | Layout B — Résumé-first | [View Layout B](https://njd54.github.io/is117_career/layout-b.html) |
 | Résumé | [View Résumé](https://njd54.github.io/is117_career/resume.html) |
 | Career Research | [View Research](https://njd54.github.io/is117_career/research.html) |
+| Portfolio final article | [View Case Study](https://njd54.github.io/is117_career/portfolio-final.html) |
 
 ## Improve
 
@@ -239,59 +240,14 @@ or shipments occur.
 - [Product Messaging Revision](https://github.com/njd54/is117-brand-studio/issues/4)
 - [Review 3 Peer Feedback](https://github.com/njd54/is117-brand-studio/issues/8)
 
-### CampusFuel — Group Business Research
+### CampusFuel — Group Business Project
 
-**Course:** IS117  
-**Project Type:** Collaborative Project  
-**Semester:** Fall 2026  
-**Status:** Research completed — development in progress  
+CampusFuel is a fictional café pickup demo built as an IS117 group project by Nicholas Duarte and Abhinav Anipeddi. The two versions share a demo order review and browser-local receipt. Nicholas researched scheduling and customization, defined Alex’s customer task, and documented acceptance checks. The demo is published, and the feedback-driven change and peer retry remain undocumented.
 
-CampusFuel is a fictional campus café designed
-to provide affordable food, coffee, convenient
-ordering, and a study-friendly environment.
-
-#### Team Members
-
-- Nicholas Duarte
-- Abhinav Anipeddi
-
-#### My Contributions
-
-- Proposed the CampusFuel business concept.
-- Researched Starbucks, Dunkin', and Wawa.
-- Examined existing mobile ordering experiences.
-- Identified features relevant to college students.
-- Created individual research documentation.
-- Collaborated on the combined group research.
-
-#### Completed Work
-
-- Competitor research.
-- Target audience analysis.
-- Individual research documentation.
-- Collaborative business planning.
-
-#### Planned Work
-
-- Mobile pickup ordering.
-- Student discounts.
-- Accessible menu information.
-- Allergen filters.
-- Study-friendly café features.
-
-The planned features are proposed functionality
-rather than completed software.
-
-The group project remains in progress. The existing
-case study link will be retained and updated when
-additional team deliverables are completed.
-
-#### Project Evidence
-
+- [Portfolio case study](https://njd54.github.io/is117_career/#campusfuel)
+- [Try Version B](https://njd54.github.io/is117_group_business/b.html)
 - [Repository](https://github.com/njd54/is117_group_business)
-- [Individual Research](https://github.com/njd54/is117_group_business/blob/main/research.md)
-- [Collaboration Issue](https://github.com/njd54/is117_group_business/issues/1)
-- [Individual Research Commit](https://github.com/njd54/is117_group_business/commit/4228090be62e2b6e78cfe0f2116a9fbacf667378)
+- [Individual research](https://github.com/njd54/is117_group_business/blob/main/docs/njd54-research.md)
 
 ### IT490 — Group Event Planner
 
