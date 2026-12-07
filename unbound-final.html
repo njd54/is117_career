@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="UNBOUND T-shirt storefront case study and live demo by Nicholas Duarte.">
+  <title>UNBOUND storefront | Nicholas Duarte</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="layout-a">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="index.html">ND.</a>
+      <nav aria-label="Portfolio">
+        <a href="index.html#projects">Projects</a>
+        <a href="portfolio-final.html">Portfolio case study</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <article>
+      <section class="section">
+        <p class="eyebrow">Nicholas Duarte · IS117 · Individual project</p>
+        <h1>UNBOUND T-shirt storefront</h1>
+        <p>UNBOUND is a fictional streetwear brand for college shoppers who want a plain white tee they can style their own way. I built two ways to buy the same $28 demo shirt, with shared shopping bag, checkout, and order history.</p>
+        <div class="project-links">
+          <a href="https://njd54.github.io/is117-brand-studio/public/layout-b.html">Try B · Purchase-first</a>
+          <a href="https://njd54.github.io/is117-brand-studio/public/index.html">Try A · Brand-first</a>
+          <a href="https://github.com/njd54/is117-brand-studio">View source code</a>
+          <a href="https://github.com/njd54/is117-brand-studio#improve">Improve record</a>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Design decision</h2>
+        <p>UNIQLO’s clear product information and straightforward purchase controls influenced how I grouped the price, size, quantity, and add-to-bag controls in Layout B. I kept UNBOUND’s oversized type and Rebel visual direction while giving shoppers a direct path to the bag. In the A/B review, the shopper hesitated on A because its image and brand copy drew attention first. The shopper reported completing the purchase in both layouts and preferred B. I chose B for the final.</p>
+        <div class="project-links">
+          <a href="https://github.com/njd54/is117-brand-studio/blob/main/SPEC.md">Competitive research and design specification</a>
+          <a href="https://github.com/njd54/is117-brand-studio/issues/8">Layout comparison · Issue #8</a>
+        </div>
+      </section>
+      <section class="section">
+        <h2>What changed after checkout feedback</h2>
+        <p>Issue #9 identified an unclear transition from placing an order to finding it again. I added a dedicated confirmation panel with the reference, quantity, and total, and a View Saved Order button that opens and highlights the corresponding order. The issue records the change and requests a retry. A separate reviewer result after that change is not recorded there.</p>
+        <p>ChatGPT assisted with implementation, troubleshooting, and test updates. The December 3 build record reports 34 passing tests, including a browser check of order persistence. That result covers the earlier Review 3 implementation. The final demo below is the check for the current confirmation flow.</p>
+        <div class="project-links">
+          <a href="https://github.com/njd54/is117-brand-studio/issues/9">Checkout feedback and change · Issue #9</a>
+          <a href="https://github.com/njd54/is117-brand-studio/blob/main/docs/build-ab.md">Verification record</a>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Live demo</h2>
+        <ol>
+          <li>Open B, start with an empty demo bag, select size M, and set quantity to two.</li>
+          <li>Add the shirts to the demo bag and verify the $56.00 total before checkout.</li>
+          <li>Use fictional details, place the demo order, and note the reference and total.</li>
+          <li>Choose View Saved Order, reload in the same browser, and show the same reference and $56.00 total.</li>
+        </ol>
+        <p>Order metadata stays in browser storage. No payment is made and checkout contact details are not retained in the saved order. Next, I’d ask a shopper to repeat the task on a phone and observe whether they find the saved order without prompting.</p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

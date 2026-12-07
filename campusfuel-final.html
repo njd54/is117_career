@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nicholas Duarte’s CampusFuel group project case study and pickup demo.">
+  <title>CampusFuel pickup demo | Nicholas Duarte</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="layout-a">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="index.html">ND.</a>
+      <nav aria-label="Portfolio">
+        <a href="index.html#projects">Projects</a>
+        <a href="portfolio-final.html">Portfolio case study</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <article>
+      <section class="section">
+        <p class="eyebrow">Nicholas Duarte · IS117 · Group project</p>
+        <h1>CampusFuel pickup demo</h1>
+        <p>Alex, a college student with a short break between classes, wants to check the price of a drink and choose a pickup time. CampusFuel is a fictional café that lets Alex complete that task and save a demo receipt.</p>
+        <div class="project-links">
+          <a href="https://njd54.github.io/is117_group_business/b.html">Try B · Quick order</a>
+          <a href="https://njd54.github.io/is117_group_business/a.html">Try A · Menu-first</a>
+          <a href="https://njd54.github.io/is117_group_business/final.html">Group demo page</a>
+          <a href="https://github.com/njd54/is117_group_business">View source code</a>
+        </div>
+      </section>
+      <section class="section">
+        <h2>What I contributed</h2>
+        <p>I researched pickup scheduling and drink customization, defined Alex’s between-class ordering task, and documented checks for prices, options, and pickup review. Abhinav Anipeddi researched café amenities and recommended checking the full pickup sequence on mobile and desktop.</p>
+        <p>We built two paths with shared pricing, review, and browser-local receipt storage. I chose B for the final demo because Alex knows what to order and can enter the choices together. A supports customers who want to browse first.</p>
+        <div class="project-links">
+          <a href="https://github.com/njd54/is117_group_business/blob/main/docs/njd54-research.md">My research</a>
+          <a href="https://github.com/njd54/is117_group_business/issues/1">Pickup research feedback · Issue #1</a>
+          <a href="https://github.com/njd54/is117_group_business/blob/main/docs/build.md#build-ab">A/B build record</a>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Feedback and what changed</h2>
+        <p>The research review shaped the order review step and the planned mobile and desktop checks. The outside reviewer reported that the flow worked without identifying a specific obstacle. The issue was closed, and a peer-driven change and retry were not recorded.</p>
+        <p>For the final demo, a separate Codex-assisted change made the receipt status name the demo pickup time and explain where to find the receipt after reload. JavaScript checks verified the save and restore messages with simulated browser storage. I would use the live reload to show the browser behavior and ask more students to test both versions without coaching.</p>
+        <div class="project-links">
+          <a href="https://github.com/njd54/is117_group_business/issues/3">Outside review · Issue #3</a>
+          <a href="https://github.com/njd54/is117_group_business/blob/main/docs/improve.md#improve">Shared Improve record</a>
+          <a href="https://github.com/njd54/is117_group_business/commit/c9c1b2d52ff56dd6965d203cf2ce4cdba99a2012">Receipt status change</a>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Live demo</h2>
+        <ol>
+          <li>In B, select one iced latte with oat milk and 12:20 p.m. demo pickup.</li>
+          <li>Review the $5.00 total, then save the demo receipt.</li>
+          <li>Reload in the same browser and find the matching receipt under Receipt.</li>
+        </ol>
+        <p>CampusFuel uses fictional prices and pickup slots. The demo takes no payment and collects no personal information.</p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

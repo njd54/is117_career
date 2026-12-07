@@ -26,6 +26,8 @@ skills, individual contributions, and professional interests.
 | Résumé | [View Résumé](https://njd54.github.io/is117_career/resume.html) |
 | Career Research | [View Research](https://njd54.github.io/is117_career/research.html) |
 | Portfolio final article | [View Case Study](https://njd54.github.io/is117_career/portfolio-final.html) |
+| UNBOUND final article | [View UNBOUND](https://njd54.github.io/is117_career/unbound-final.html) |
+| CampusFuel final article | [View CampusFuel](https://njd54.github.io/is117_career/campusfuel-final.html) |
 
 ## Improve
 
